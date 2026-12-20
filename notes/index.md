@@ -2,9 +2,9 @@
 
 ## Latest Finds
 
+- [Optimizing DuckDB Spatial Queries](https://www.geomermaids.com/cookbook/duckdb-spatial/): Compare DuckDB and PostGIS query plans for spatial joins on FEMA flood zones. · [[SQL]]
 - [Git and GitHub CLI Installation Guide](https://courses.spatialthoughts.com/install-git-github.html#configure-github-cli): Install and configure Git and GitHub CLI on Windows, macOS or Linux. · [[Git]]
 - [Claude At Work](https://offers.hubspot.com/view/claude-ai-at-work-mindstream): Compares Claude chat, Skills, Cowork, Code and Design for workplace tasks. · [[AI_At_Work]]
-- [Groundsource: A Dataset of Flood Events from News](https://zenodo.org/records/18647054): News reports document 2.6 million floods across more than 150 countries. · [[Floods]]
 
 ## Topics
 
@@ -25,3 +25,5 @@
 - [[Python]] — Python packages for geospatial analysis.
 
 - [[Remote_Sensing]] — Satellite imagery and derived products for mapping Earth’s surface.
+
+- [[SQL]] — SQL techniques for querying and optimizing spatial data.
