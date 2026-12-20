@@ -2,9 +2,9 @@
 
 ## Latest Finds
 
+- [Neo4j Knowledge Graphs](https://neo4j.com/use-cases/knowledge-graph/): Neo4j shows how graphs connect entities and describe what their relationships mean. · [[Knowledge_Graphs]]
+- [Install Git on macOS](https://git-scm.com/install/mac): Install Git with Homebrew, MacPorts, or Apple’s Xcode Command Line Tools. · [[Git]]
 - [Optimizing DuckDB Spatial Queries](https://www.geomermaids.com/cookbook/duckdb-spatial/): Compare DuckDB and PostGIS query plans for spatial joins on FEMA flood zones. · [[SQL]]
-- [Git and GitHub CLI Installation Guide](https://courses.spatialthoughts.com/install-git-github.html#configure-github-cli): Install and configure Git and GitHub CLI on Windows, macOS or Linux. · [[Git]]
-- [Claude At Work](https://offers.hubspot.com/view/claude-ai-at-work-mindstream): Compares Claude chat, Skills, Cowork, Code and Design for workplace tasks. · [[AI_At_Work]]
 
 ## Topics
 
@@ -21,6 +21,8 @@
 - [[Floods]] — Historical flood events and the sources used to document them.
 
 - [[Git]] — Version control with Git and command-line workflows for GitHub.
+
+- [[Knowledge_Graphs]] — How graphs represent entities and their relationships.
 
 - [[Python]] — Python packages for geospatial analysis.
 
