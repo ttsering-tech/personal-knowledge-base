@@ -1,0 +1,72 @@
+site_name: Personal Knowledge Base
+site_url: https://ttsering-tech.github.io/personal-knowledge-base/
+repo_url: https://github.com/ttsering-tech/personal-knowledge-base
+repo_name: ttsering-tech/personal-knowledge-base
+edit_uri: edit/main/notes/
+
+docs_dir: notes
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - navigation.instant
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+
+hooks:
+  - hooks.py
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+plugins:
+  - search
+  - exclude-search:
+      exclude:
+        - log.md
+  - roamlinks
+
+nav:
+  - Home:
+    - index.md
+    - AI At Work: AI_At_Work.md
+    - Agentic Coding: Agentic_Coding.md
+    - Agriculture: Agriculture.md
+    - Data: Data.md
+    - Embeddings: Embeddings.md
+    - Floods: Floods.md
+    - Git: Git.md
+    - Python: Python.md
+    - Remote Sensing: Remote_Sensing.md
+    - Changelog: log.md
