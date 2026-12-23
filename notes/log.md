@@ -7,3 +7,4 @@
 - 2026-12-20 — Website setup — Added Latest Finds and configured GitHub Pages navigation for nine topics.
 - 2026-12-20 — New_Notes.md — Added the DuckDB spatial joins guide to SQL, linked Data, refreshed Latest Finds and navigation, and archived New_Notes_2026-12-20_03.md.
 - 2026-12-20 — New_Notes.md — Added Git installation for macOS and Neo4j knowledge graphs, linked Data, updated navigation and Latest Finds, and archived New_Notes_2026-12-20_04.md.
+- 2026-12-23 — New_Notes.md — Added Spatial Thoughts OpenCourseWare to Geospatial Analysis, linked Python and Remote Sensing, refreshed Latest Finds and navigation, and archived New_Notes_2026-12-23.md.

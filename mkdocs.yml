@@ -66,6 +66,7 @@ nav:
     - Data: Data.md
     - Embeddings: Embeddings.md
     - Floods: Floods.md
+    - Geospatial Analysis: Geospatial_Analysis.md
     - Git: Git.md
     - Knowledge Graphs: Knowledge_Graphs.md
     - Python: Python.md
